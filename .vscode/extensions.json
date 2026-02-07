@@ -6,7 +6,7 @@
     "dbaeumer.vscode-eslint",
     "thibault-vanderseypen.i18n-json-editor",
     "snyk-security.snyk-vulnerability-scanner",
-    "pflannery.vscode-versionlens",
+    "legalfina.npm-version-lens",
     "orta.vscode-jest",
     "esbenp.prettier-vscode",
     "christian-kohler.npm-intellisense",
